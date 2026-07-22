@@ -1,0 +1,353 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+.header{
+    background: #4D4D4D;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+.nav-links{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+.nav-links li a{
+    text-decoration: none;
+    color: #fff;
+    margin: 30px;
+}
+.home{
+    background: #CCCCCC26;
+    padding: 72px;
+}
+.home .container{
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+.home-content{}
+.home-content h1{
+    font-size: 40px;
+}
+.home-content h1 span{
+    color: #FDBA0E;
+}
+.home-content p{
+    font-size: 22px;
+    margin: 40px;
+}
+.form{
+    background: #fff;
+    padding: 20px;
+}
+.form-row{
+    display: flex;
+}
+.form-row input{
+    background: #F4F4F4;
+    border: none;
+    outline: none;
+    width: 336px;
+    height: 46px;
+    padding: 20px;
+    margin: 11px;
+}
+.btn-submit{
+    border: none;
+    outline: none;
+    background: #FDBA0E;
+    color: #fff;
+    cursor: pointer;
+    margin: 14px;
+    width: 188px;
+    height: 48px;
+    border-radius: 4px;
+}
+.about{
+    display: flex;
+    justify-content: space-around;
+    padding: 80px;
+}
+.skills{
+    position: relative;
+    width: 486px;
+}
+.skills::before{
+	content: '';
+	background-image: url('image/Lightning fast 1.png');
+	background-position: center;
+	background-size: contain;
+	background-repeat: no-repeat;
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	z-index: 1;
+}
+.skill{
+    margin-bottom: 30px;
+}
+.progress{
+    height: 20px;
+    background: #E4E4E4;
+    border-radius: 40px;
+    display: flex;
+    position: relative;
+}
+.progress-bar{border-radius: 40px;background: #0066FF;position: relative;line-height: 20px;}
+.progress span{position: absolute;right: 25px;font-size: 13px;font-weight: 700;color: #fff;}
+.progress i{
+    position: absolute;
+    right: 5px;
+    color: #fdba0e;
+    top: 3px;
+}
+.skill p{
+    margin-top: 10px;
+    font-size: 18px;
+}
+.about-content{
+    max-width: 478px;
+}
+.about-content h2{
+    font-size: 28px;
+    font-weight: 100;
+    padding-bottom: 10px;
+    position: relative;
+}
+.about-content h2::before{content: '';position: absolute;bottom: 0;width: 100%;border-bottom: 3px solid #FDBA0E;border-radius: 4px;}
+.about-content p{
+    font-size: 18px;
+    margin: 40px 0;
+    max-width: 415px;
+}
+.companies{
+    padding: 70px;
+    text-align: center;
+    background: #CCCCCC26;
+}
+.section-title{
+    margin-bottom: 60px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-weight: 100;
+}
+.section-title::before{content: '';position: absolute;width: 132px;border-bottom: 3px solid #fdba0e;bottom: 0;}
+.companies-container{
+    display: flex;
+    justify-content: center;
+}
+.company{
+    margin: 0 35px;
+}
+.company img{
+    height: 35px;
+}
+.works{
+    padding: 40px 40px 80px;
+    position: relative;
+}
+.works-title{
+    display: inline;
+    font-size: 28px;
+    position: relative;
+    padding: 10px 0;
+    font-weight: 100;
+}
+.works-title::before{content: '';position: absolute;bottom: 0;border: 3px solid #FDBA0E;width: 157px;border-radius: 4px;}
+.works-wrapper{
+    display: flex;
+    overflow: hidden;
+    margin: 30px 41px 0;
+}
+.work-card{
+    background: #F7F7F7;
+    margin-right: 80px;
+    padding: 25px;
+    border-radius: 6px;
+    min-width: 536px;
+}
+.website-name{
+    margin-bottom: 20px;
+}
+.website-name i{}
+.link-website{
+    text-decoration: none;
+    font-size: 18px;
+    color: #0645AD;
+}
+.work-card h3{
+    text-align: center;
+}
+.speed-result{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px auto;
+    align-items: center;
+    width: 400px;
+}
+.progress-circle{
+    position: relative;
+    width: 129px;
+    height: 129px;
+    text-align: center;
+}
+.progress-circle svg{
+    width: 100%;
+    height: 100%;
+    transform: rotate(310deg);
+}
+.progress-circle circle{
+    fill: none;
+    stroke-width: 10;
+}
+.bg{
+    stroke: #E5E5E5;
+}
+.progress{
+    stroke: #0066FF;
+    stroke-linecap: round;
+    stroke-dasharray: 314;
+}
+.circle-content{
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.circle-content h3{
+    margin: 0;
+}
+.circle-content span{
+    font-size: 14px;
+    color: #777;
+}
+.features{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.feature{
+    flex: 0 0 50%;
+    padding: 25px;
+    font-size: 18px;
+}
+.feature i{
+    color: #fdba0e;
+    margin-right: 10px;
+}
+.slider-dots{display: flex;justify-content: center;margin-top: 40px;}
+.slider-dots span{
+    width: 16px;
+    height: 16px;
+    background: #F7F7F7;
+    margin: 0 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.slider-dots span.active{
+    background: #FDBA0E;
+}
+.testimonials{
+    background: #F7F7F7;
+    padding: 40px 40px 60px;
+}
+.testimonials-container{
+    max-width: 1120px;
+    margin: 0 auto;
+}
+.testimonials-content{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    margin-bottom: 50px;
+}
+.testimonial-card{
+    width: 475px;
+    background: #fff;
+    color: #000;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 5px 6px 8px #d6d6d6;
+}
+.testimonial-header{
+    margin-bottom: 20px;
+}
+.client{
+    display: flex;
+}
+.client img{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+.client h3{
+    font-size: 18px;
+    font-weight: 100;
+}
+.client span{
+    font-size: 13px;
+    color: #808080;
+}
+.testimonial-card p{
+    font-size: 16px;
+}
+.slider-btn{
+    background: none;
+    border: none;
+    outline: none;
+    position: absolute;
+    top: 50%;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+.slider-btn.prev{
+    border-left: 2px solid #C5C5C5;
+    border-top: 2px solid #C5C5C5;
+    left: 0;
+    transform: rotate(-45deg);
+    cursor: default;
+}
+.slider-btn.next{
+    border-right: 2px solid #1A1A1A;
+    border-top: 2px solid #1A1A1A;
+    right: 0;
+    transform: rotate(45deg);
+}
+.testimonials .dot{
+    background: #fff;
+}
+.footer{
+    display: flex;
+    background: #4D4D4D;
+    justify-content: space-between;
+    padding: 40px;
+    color: #fff;
+}
+.logo{
+    text-decoration: none;
+    color: #fff;
+}
+.logo i{
+    color: #fdba0e;
+}
+.footer-social span{
+    margin-right: 7px;
+}
+.footer-social a{
+    background: #00000061;
+    padding: 7px;
+    border-radius: 50%;
+    color: #fff;
+    margin: 0 3px;
+}
