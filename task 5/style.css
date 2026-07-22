@@ -235,7 +235,7 @@
     flex-wrap: wrap;
 }
 .feature{
-    flex: 0 0 50%;
+    width: 240px;
     padding: 25px;
     font-size: 18px;
 }
